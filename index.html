@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>胡子风 | 个人主页</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== Navigation ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">Hzf.</a>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#about" class="nav-link">关于</a></li>
+        <li><a href="#skills" class="nav-link">技能</a></li>
+        <li><a href="#projects" class="nav-link">项目</a></li>
+        <li><a href="#experience" class="nav-link">经历</a></li>
+        <li><a href="#contact" class="nav-link">联系</a></li>
+      </ul>
+      <div class="nav-toggle" id="navToggle">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== Hero ===== -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <div class="gradient-sphere"></div>
+      <div class="grid-overlay"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-avatar">
+        <div class="avatar-ring">
+          <span>H</span>
+        </div>
+      </div>
+      <h1 class="hero-title">胡子风</h1>
+      <p class="hero-subtitle">Hu Zifeng</p>
+      <p class="hero-tagline">云原生开发者 · Cloud Native Developer</p>
+      <div class="hero-actions">
+        <a href="#about" class="btn btn-primary">了解我 <i class="fas fa-arrow-down"></i></a>
+        <a href="#contact" class="btn btn-outline">联系方式</a>
+      </div>
+      <div class="hero-social">
+        <a href="mailto:1573833784@qq.com" title="Email"><i class="fas fa-envelope"></i></a>
+        <a href="https://github.com/quill8266" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+        <a href="https://gitee.com/quill8266" target="_blank" title="Gitee"><i class="fas fa-code"></i></a>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <span>向下滚动</span>
+      <i class="fas fa-chevron-down"></i>
+    </div>
+  </section>
+
+  <!-- ===== About ===== -->
+  <section class="section" id="about">
+    <div class="container">
+      <h2 class="section-title fade-in">关于我</h2>
+      <p class="section-subtitle fade-in">About Me</p>
+      <div class="about-grid">
+        <div class="about-card fade-in">
+          <div class="about-icon"><i class="fas fa-user-graduate"></i></div>
+          <h3>学生</h3>
+          <p>软件工程专业在校生，专注于云计算与容器化技术的学习与实践。</p>
+        </div>
+        <div class="about-card fade-in">
+          <div class="about-icon"><i class="fas fa-cloud"></i></div>
+          <h3>云原生爱好者</h3>
+          <p>热爱 Kubernetes、Docker 等云原生技术，动手实践能力强，喜欢从零搭建集群。</p>
+        </div>
+        <div class="about-card fade-in">
+          <div class="about-icon"><i class="fas fa-rocket"></i></div>
+          <h3>终身学习者</h3>
+          <p>持续探索前沿技术，乐于将理论转化为实际项目经验，相信动手是最好的学习方式。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Skills ===== -->
+  <section class="section section-alt" id="skills">
+    <div class="container">
+      <h2 class="section-title fade-in">技能</h2>
+      <p class="section-subtitle fade-in">Skills & Technologies</p>
+      <div class="skills-grid">
+        <div class="skill-category fade-in">
+          <h3><i class="fas fa-cloud"></i> 云原生</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">Kubernetes</span>
+            <span class="skill-tag">Docker</span>
+            <span class="skill-tag">Minikube</span>
+            <span class="skill-tag">containerd</span>
+            <span class="skill-tag">cri-dockerd</span>
+          </div>
+        </div>
+        <div class="skill-category fade-in">
+          <h3><i class="fas fa-code"></i> 编程语言</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">Java</span>
+            <span class="skill-tag">Python</span>
+            <span class="skill-tag">Go</span>
+            <span class="skill-tag">JavaScript</span>
+            <span class="skill-tag">Shell</span>
+          </div>
+        </div>
+        <div class="skill-category fade-in">
+          <h3><i class="fas fa-tools"></i> 工具</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">Linux</span>
+            <span class="skill-tag">Git</span>
+            <span class="skill-tag">kubectl</span>
+            <span class="skill-tag">Helm</span>
+            <span class="skill-tag">CI/CD</span>
+          </div>
+        </div>
+        <div class="skill-category fade-in">
+          <h3><i class="fas fa-database"></i> 运维</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">openEuler</span>
+            <span class="skill-tag">CentOS</span>
+            <span class="skill-tag">Nginx</span>
+            <span class="skill-tag">防火墙</span>
+            <span class="skill-tag">网络配置</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Projects ===== -->
+  <section class="section" id="projects">
+    <div class="container">
+      <h2 class="section-title fade-in">项目</h2>
+      <p class="section-subtitle fade-in">Projects</p>
+      <div class="projects-grid">
+        <div class="project-card fade-in">
+          <div class="project-header">
+            <span class="project-icon"><i class="fas fa-server"></i></span>
+            <span class="project-status done">已完成</span>
+          </div>
+          <h3>Minikube 搭建 K8s 集群</h3>
+          <p>在 openEuler 24.03 上通过 Minikube (driver=none) 搭建 Kubernetes v1.28.0 集群，配置 cri-dockerd 容器运行时，解决 CNI 插件路径等兼容性问题。</p>
+          <div class="project-tags">
+            <span>Minikube</span><span>K8s</span><span>openEuler</span>
+          </div>
+        </div>
+        <div class="project-card fade-in">
+          <div class="project-header">
+            <span class="project-icon"><i class="fas fa-cubes"></i></span>
+            <span class="project-status done">已完成</span>
+          </div>
+          <h3>Pod 亲密性测试</h3>
+          <p>创建多容器 Pod 验证共享存储（emptyDir）和共享网络命名空间，实践 Sidecar 模式，验证 write/read 容器间的数据实时同步。</p>
+          <div class="project-tags">
+            <span>Pod</span><span>Volume</span><span>Sidecar</span>
+          </div>
+        </div>
+        <div class="project-card fade-in">
+          <div class="project-header">
+            <span class="project-icon"><i class="fas fa-balance-scale"></i></span>
+            <span class="project-status done">已完成</span>
+          </div>
+          <h3>K8s 负载均衡与扩缩容</h3>
+          <p>部署自定义 HTTP Server 镜像，创建 NodePort Service，验证 Service 负载均衡和 Deployment 水平扩缩容功能。</p>
+          <div class="project-tags">
+            <span>Service</span><span>Deployment</span><span>HPA</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Experience ===== -->
+  <section class="section section-alt" id="experience">
+    <div class="container">
+      <h2 class="section-title fade-in">学无止境</h2>
+      <p class="section-subtitle fade-in">Learning Journey</p>
+      <div class="timeline">
+        <div class="timeline-item fade-in">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">2024 - 至今</div>
+          <div class="timeline-content">
+            <h3>云原生技术深耕</h3>
+            <p>系统学习 Kubernetes 集群搭建与管理、容器化部署、服务编排等核心技术栈。</p>
+          </div>
+        </div>
+        <div class="timeline-item fade-in">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">2024</div>
+          <div class="timeline-content">
+            <h3>Linux 系统运维</h3>
+            <p>深入学习 openEuler/CentOS 系统管理、网络配置、安全策略等运维技能。</p>
+          </div>
+        </div>
+        <div class="timeline-item fade-in">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">2023</div>
+          <div class="timeline-content">
+            <h3>编程基础奠基</h3>
+            <p>掌握 Java、Python、Go 等多语言编程，学习 Git 版本控制与团队协作流程。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Contact ===== -->
+  <section class="section" id="contact">
+    <div class="container">
+      <h2 class="section-title fade-in">联系我</h2>
+      <p class="section-subtitle fade-in">Get In Touch</p>
+      <div class="contact-grid">
+        <a href="mailto:1573833784@qq.com" class="contact-card fade-in">
+          <i class="fas fa-envelope"></i>
+          <h3>Email</h3>
+          <p>1573833784@qq.com</p>
+        </a>
+        <a href="https://github.com/quill8266" target="_blank" class="contact-card fade-in">
+          <i class="fab fa-github"></i>
+          <h3>GitHub</h3>
+          <p>@quill8266</p>
+        </a>
+        <a href="https://gitee.com/quill8266" target="_blank" class="contact-card fade-in">
+          <i class="fas fa-code-branch"></i>
+          <h3>Gitee</h3>
+          <p>@quill8266</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <p>&copy; 2026 胡子风. Built with <i class="fas fa-heart"></i> and <i class="fas fa-cloud"></i></p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
